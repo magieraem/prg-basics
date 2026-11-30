@@ -4,8 +4,9 @@ def read_from_file(name):
     return content
 
 file_content = read_from_file('pets.txt')
-file_lines = file_content.split()
+file_lines = file_content.splitlines()
 
+
+sum = 0
 for line in file_lines:
-     i+=1
-    print(line)
+    print(f"{line} - {len(line.split())}")
