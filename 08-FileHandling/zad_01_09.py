@@ -9,6 +9,8 @@ file_name = 'it_company.txt'
 job_title = 'Software Engineer'
 
 with open(file_name, 'r') as file:
+    index = 0
     for line in file:
         if job_title in line:
-            print(line)
+            index += 1
+            print(f"{index}. {line.strip()}")
